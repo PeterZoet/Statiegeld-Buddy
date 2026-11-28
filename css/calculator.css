@@ -1,0 +1,24 @@
+.grocery-section { padding:12px 14px; }
+.grocery-section label { display:block;font-weight:800;margin-bottom:7px; }
+.amount-wrap { position:relative; }
+.amount-wrap .currency { position:absolute;left:14px;top:50%;transform:translateY(-50%);font-weight:900;color:var(--muted); }
+.amount-input { width:100%;min-height:58px;padding:8px 12px 8px 38px;border:2px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);font-size:1.55rem;font-weight:900;text-align:right; }
+.category-list { display:grid;gap:8px; }
+.category-row { min-height:104px;display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px;border:1.5px solid var(--border);border-radius:12px;background:var(--surface); }
+.category-details { min-width:0; }
+.category-name { font-size:1rem;font-weight:900;line-height:1.18;overflow-wrap:anywhere; }
+.category-price { color:var(--muted);margin-top:4px;font-weight:700; }
+.quantity-controls { grid-column:3;display:grid;grid-template-columns:48px 68px 48px;gap:6px; }
+.quantity-controls input { width:68px;height:48px;border:1.5px solid var(--border);border-radius:10px;text-align:center;font-size:1.05rem;font-weight:900;background:var(--surface);color:var(--text); }
+.category-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px; }
+.category-card { border:1.5px solid var(--border);border-radius:12px;background:var(--surface);padding:12px; }
+.category-card .category-head { display:flex;align-items:center;gap:8px;margin-bottom:12px; }
+.category-card .category-name { flex:1; }
+.category-card .quantity-controls { grid-column:auto;grid-template-columns:48px minmax(54px,1fr) 48px;width:100%; }
+.category-card .quantity-controls input { width:100%; }
+.summary { border:2px solid var(--green);background:var(--surface);border-radius:14px;padding:14px;margin:14px 0; }
+.summary-line { display:flex;justify-content:space-between;gap:12px;font-weight:800; }
+.summary-label { display:block;color:var(--muted);font-size:.85rem;margin-bottom:3px; }
+.summary-result { margin-top:12px;padding-top:12px;border-top:1px solid var(--border);text-align:center; }
+.summary-result strong { display:block;font-size:1.75rem;color:var(--green); }
+.summary-result .summary-label { color:var(--text);font-weight:900;text-transform:uppercase;letter-spacing:.02em; }

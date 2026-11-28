@@ -1,0 +1,4 @@
+@media (min-width:600px) { #app { padding:24px 20px 32px; } .category-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:390px) { #app { padding-inline:10px; } .category-row { grid-template-columns:42px minmax(0,1fr); } .category-row .quantity-controls { grid-column:1/-1;grid-template-columns:48px 1fr 48px;width:100%; } .category-row .quantity-controls input { width:100%; } .category-card { padding:9px; } .category-card .quantity-controls { grid-template-columns:44px minmax(48px,1fr) 44px; } .category-card .icon-button { width:44px; } .bottom-nav button { font-size:.68rem; } }
+@media (max-height:520px) { .bottom-nav { height:58px;padding-top:4px;padding-bottom:4px; } .bottom-nav svg { width:20px;height:20px; } body { padding-bottom:64px; } }
+@media (prefers-reduced-motion:no-preference) { button { transition:background-color .12s,border-color .12s,transform .08s; } button:active { transform:scale(.98); } }

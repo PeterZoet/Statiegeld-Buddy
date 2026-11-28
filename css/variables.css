@@ -1,0 +1,20 @@
+:root {
+  --navy:#102a43; --green:#18864b; --green-dark:#12683b; --green-soft:#eaf6ef;
+  --bg:#f4f7f5; --surface:#fff; --text:#17252f; --muted:#5d6b73; --border:#bcc8c1;
+  --danger:#b93838; --danger-soft:#fff0f0; --warning:#a15c00;
+  --radius:14px; --shadow:0 5px 18px rgba(16,42,67,.08);
+  --font-size:16px;
+}
+:root[data-theme="dark"] {
+  --navy:#091d31; --green:#43b66f; --green-dark:#78d69b; --green-soft:#183d2a;
+  --bg:#0d1a24; --surface:#142532; --text:#edf5f1; --muted:#bdc9c3; --border:#52665d;
+  --danger:#ff8585; --danger-soft:#4b2525; --warning:#ffc66d; --shadow:0 5px 18px rgba(0,0,0,.22);
+}
+:root[data-font="small"] { --font-size:14px; }
+:root[data-font="large"] { --font-size:18px; }
+* { box-sizing:border-box; }
+html { font-size:var(--font-size); }
+body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+button,input,textarea,select { font:inherit; }
+button { cursor:pointer; }
+:focus-visible { outline:3px solid #4e95f4; outline-offset:2px; }
